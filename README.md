@@ -1,2 +1,2 @@
-# wide-open-docs
-Public documentation and privacy policy for WideOpen
+# The Red Headed StepChild - Docs
+Public documentation and privacy policy
