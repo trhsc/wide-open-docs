@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — WideOpen</title>
+<meta name="description" content="Privacy policy for WideOpen, the motorcycle speed-based volume app from The Red Headed StepChild.">
+<link rel="icon" type="image/png" href="/assets/icons/wideopen-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/wideopen-180.png">
+<link rel="shortcut icon" href="/assets/icons/wideopen-favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/icons/trhsc-mark-72.png" alt="">The Red Headed StepChild</a>
+    <nav class="crumbs"><a href="/">Docs</a> / <a href="/wideopen/">WideOpen</a> / Privacy Policy</nav>
+  </div>
+</header>
+
+<main>
+  <h1>WideOpen Privacy Policy</h1>
+  <p class="subtitle">Effective July 31, 2026</p>
+
+  <p>WideOpen is developed by The Red Headed StepChild (Brent Niemerg). This policy explains what WideOpen does and doesn't do with your information. The short version: WideOpen has no user accounts, no ads, and no analytics tracking. Almost everything the app knows about you and your rides stays on your device.</p>
+
+  <div class="toc">
+    <p>On this page</p>
+    <ul>
+      <li><a href="#device">What stays on your device</a></li>
+      <li><a href="#network">What ever leaves your device</a></li>
+      <li><a href="#permissions">Permissions WideOpen asks for</a></li>
+      <li><a href="#retention">How long data is kept</a></li>
+      <li><a href="#third-party">Third-party services</a></li>
+      <li><a href="#children">Children's privacy</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <h2 id="device">What stays on your device</h2>
+  <p>WideOpen has no backend server and no user accounts. All of the following is stored only in the app's local database on your phone, and is never transmitted anywhere by WideOpen unless you deliberately export, back up, or share it yourself:</p>
+  <ul>
+    <li><strong>Location and speed.</strong> WideOpen uses your device's GPS to read your current travel speed, which is what it uses to adjust media volume. If you record a journey (Pro), your GPS track, route, and any location tied to a log entry is saved locally.</li>
+    <li><strong>Journeys, sessions, and log entries.</strong> Trip names, descriptions, timestamps, notes, odometer readings, and cost entries you create.</li>
+    <li><strong>Photos and signatures.</strong> Photos attached to log entries (taken with the Camera permission or picked from your gallery) and Iron Butt Association witness signatures drawn on-screen. These are saved either in the app's private storage or in a folder you choose, and are never uploaded.</li>
+    <li><strong>Profiles, alerts, saved destinations, and routes.</strong> Anything you set up for your own use in the app.</li>
+    <li><strong>App settings.</strong> Your speed/volume thresholds, speed unit, language, and preferred map app.</li>
+  </ul>
+  <p>Exports (PDF, CSV, JSON, GPX, or a full backup .zip) are written to your device and only leave it if you choose to share, email, or upload the file yourself — WideOpen doesn't do this on its own.</p>
+
+  <h2 id="network">What ever leaves your device</h2>
+  <p>WideOpen makes network requests in exactly two situations:</p>
+  <ul>
+    <li><strong>Map tiles.</strong> The Destinations and Routes screens, and the ride-track map, display map imagery pulled live from OpenStreetMap's tile servers (via the open-source osmdroid library). Loading these tiles works like loading any image on the web: OpenStreetMap's servers see the IP address and general area of the map tiles being requested. WideOpen does not send them your saved journey data, destinations, or account information — only the tile requests needed to draw the map you're currently looking at.</li>
+    <li><strong>Feedback you submit.</strong> If you use Send Feedback in the app, your message, the category you selected, and a reply email address (if you provide one) are sent to Formspree, a third-party form-delivery service, so the message can reach the developer. If you select "Request Pro Trial," your device ID is also included in that submission — this is how a trial code can be generated and matched to your device. Nothing is sent unless you tap Submit.</li>
+  </ul>
+  <p>WideOpen does not contain advertising SDKs, analytics SDKs, or crash-reporting SDKs, and does not sell or share your data with advertisers.</p>
+
+  <h2 id="permissions">Permissions WideOpen asks for</h2>
+  <table>
+    <tr><th>Permission</th><th>What it's used for</th></tr>
+    <tr><td>Location (fine/coarse)</td><td>Reads GPS speed to adjust volume; records your route while a journey is active (Pro).</td></tr>
+    <tr><td>Camera</td><td>Attaches photos to log entries and scans Pro redemption QR codes (Pro).</td></tr>
+    <tr><td>Notifications</td><td>Shows the persistent status notification while WideOpen is running, as required for a foreground service.</td></tr>
+    <tr><td>Run in the foreground / start on boot</td><td>Lets WideOpen keep adjusting volume and tracking GPS reliably with the screen off, for rides that can run many hours.</td></tr>
+    <tr><td>Internet / network state</td><td>Loads map tiles and sends feedback you choose to submit (see above).</td></tr>
+  </table>
+  <p>You can revoke any of these at any time in your device's app settings; WideOpen will simply be unable to perform the related feature (for example, volume adjustment requires location access to function).</p>
+
+  <h2 id="retention">How long data is kept</h2>
+  <p>Journey data, photos, signatures, and settings stay on your device until you delete them in-app, or until you uninstall WideOpen (which removes the app's local data, subject to your device's own backup settings). Because there's no server, there's no copy of your data anywhere else for WideOpen to retain or delete on your behalf. Pro redemption codes and device IDs used to verify them are also processed and checked entirely on-device.</p>
+
+  <h2 id="third-party">Third-party services</h2>
+  <p>WideOpen relies on two outside services, described above:</p>
+  <ul>
+    <li><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> — supplies the map tiles shown in the app.</li>
+    <li><a href="https://formspree.io/legal/privacy-policy/" target="_blank" rel="noopener">Formspree</a> — delivers feedback messages submitted through the app to the developer.</li>
+  </ul>
+  <p>Each service's own privacy policy governs how it handles the limited data described above. WideOpen does not otherwise share data with any third party.</p>
+
+  <h2 id="children">Children's privacy</h2>
+  <p>WideOpen is not directed at children and is not intended for use by anyone under 13. The app does not knowingly collect information from children.</p>
+
+  <h2 id="changes">Changes to this policy</h2>
+  <p>If WideOpen's data practices change — for example, when in-app purchases are added — this page will be updated and the effective date above will change accordingly.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions about this policy or how WideOpen handles your data can be sent to <a href="mailto:feedback@wideopen.trhsc.org">feedback@wideopen.trhsc.org</a>, or through Send Feedback in the app.</p>
+</main>
+
+<footer class="site-footer">
+  © 2026 The Red Headed StepChild. Docs for <a href="/wideopen/">WideOpen</a>.
+</footer>
+</body>
+</html>

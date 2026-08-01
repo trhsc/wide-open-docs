@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Help & User Guide — WideOpen</title>
+<meta name="description" content="How to use WideOpen: media volume control, journeys, GPS tracking, IBA certification rides, and more.">
+<link rel="icon" type="image/png" href="/assets/icons/wideopen-32.png">
+<link rel="apple-touch-icon" href="/assets/icons/wideopen-180.png">
+<link rel="shortcut icon" href="/assets/icons/wideopen-favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header-inner">
+    <a class="brand" href="/"><img class="brand-mark" src="/assets/icons/trhsc-mark-72.png" alt="">The Red Headed StepChild</a>
+    <nav class="crumbs"><a href="/">Docs</a> / <a href="/wideopen/">WideOpen</a> / Help</nav>
+  </div>
+</header>
+
+<main>
+  <h1>WideOpen Help & User Guide</h1>
+  <p class="subtitle">Everything WideOpen does, and how to use it. Features marked <span class="pro-badge">PRO</span> require a Pro redemption code — see <a href="#pro-access">Pro Access &amp; Feedback</a> below.</p>
+
+  <div class="toc">
+    <p>On this page</p>
+    <ul>
+      <li><a href="#getting-started">Getting Started</a></li>
+      <li><a href="#volume">Media Volume Control</a></li>
+      <li><a href="#alerts">Alerts</a></li>
+      <li><a href="#permissions">Permissions</a></li>
+      <li><a href="#journeys">Journeys</a></li>
+      <li><a href="#log-entries">Log Entries</a></li>
+      <li><a href="#gps-track">GPS Track Recording</a></li>
+      <li><a href="#exporting">Exporting Your Journey</a></li>
+      <li><a href="#profiles">Profiles</a></li>
+      <li><a href="#iba">IBA Certification Rides</a></li>
+      <li><a href="#destinations">Saved Destinations &amp; Routes</a></li>
+      <li><a href="#settings">Settings &amp; Data</a></li>
+      <li><a href="#widget">Home Screen Widget</a></li>
+      <li><a href="#riding-tips">Riding Tips</a></li>
+      <li><a href="#pro-access">Pro Access &amp; Feedback</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </div>
+
+  <h2 id="getting-started">Getting Started</h2>
+  <p>WideOpen automatically raises or lowers your media volume as your speed changes, so music, GPS directions, or podcasts stay audible at highway speed without blasting your ears at a stoplight. It's built for motorcycle tourers, especially riders pursuing Iron Butt Association (IBA) endurance certification.</p>
+  <p>Set a minimum speed and volume, and a maximum speed and volume. Below your minimum speed, volume holds at your minimum. Above your maximum speed, it holds at your maximum. In between, it scales smoothly. For example: minimum speed at volume 3, maximum speed at volume 13 — at a speed roughly two-thirds of the way to your max, volume lands around 8.</p>
+  <p><strong>Free tier</strong> gets you the core volume control (Start/Stop from the Home screen, the widget, and launcher shortcuts), the persistent status notification, language, and speed unit. <strong>Pro</strong> (one-time unlock) adds Profiles, Journey and session logging, GPS track recording, IBA certification mode, the camera quick-log, Saved Destinations, and Export/Import.</p>
+
+  <h2 id="volume">Media Volume Control</h2>
+  <p>Tap START on the Home screen to begin. WideOpen reads your GPS speed and adjusts your media volume between your set minimum and maximum automatically.</p>
+  <p>You can change settings or load a different profile <span class="pro-badge">PRO</span> while the service is running — changes apply immediately, no restart needed.</p>
+
+  <h2 id="alerts">Alerts</h2>
+  <p>Alerts play a sound during a ride based on a trigger you define — hydration reminders, scheduled check-ins, mileage intervals, or any other timed cue.</p>
+  <h3>Trigger types</h3>
+  <ul>
+    <li><strong>Interval</strong> — fires every N minutes (for example, every 30 minutes for a hydration reminder).</li>
+    <li><strong>Clock Time</strong> — fires once a day at a specific hour and minute (for example, 1:00 PM for a lunch stop).</li>
+    <li><strong>Distance</strong> — fires every set distance (for example, every 50 miles or km for a fuel check).</li>
+  </ul>
+  <h3>Profile vs. session alerts</h3>
+  <p>Profile alerts <span class="pro-badge">PRO</span> attach to a saved profile and load automatically when the service starts with that profile active. Session alerts are added on the fly from the Home screen while the service is running — tap the + next to Session Alerts. They disappear when the service stops, and this works on both Free and Pro tiers.</p>
+  <h3>Other details</h3>
+  <p>Leave Max Repeats blank for an alert to fire indefinitely, or enter a number to cap it — once the limit is hit, the alert is exhausted and won't fire again. Tap the Sound button when adding or editing an alert to pick a tone from your system sound picker; leave it default for a standard notification tone. While the service is running, the Alerts card on the Home screen shows each alert's fire count, and exhausted alerts are greyed out and labeled "done." Alert sounds play at your current media volume — the same stream WideOpen is adjusting, so they'll be louder at highway speed and softer when you're stopped.</p>
+
+  <h2 id="permissions">Permissions</h2>
+  <p>WideOpen requires location permission to read your GPS speed for volume control and to record GPS routes during journeys. Without it, neither feature can run. On Android 13 and above, notification permission is also required to display the persistent status notification while WideOpen is running.</p>
+  <p>Camera permission <span class="pro-badge">PRO</span> is requested the first time you attach a photo to a log entry or use the notification's quick-camera action — it's only needed if you use photo attachments.</p>
+  <h3>Turning a permission back on</h3>
+  <ol>
+    <li>Open your phone's Settings</li>
+    <li>Tap Apps → WideOpen</li>
+    <li>Tap Permissions → Location</li>
+    <li>Select "Allow only while using the app" or "Allow all the time"</li>
+  </ol>
+
+  <h2 id="journeys">Journeys <span class="pro-badge">PRO</span></h2>
+  <p>A Journey is a top-level record of a trip. Start one from the Journeys tab before you head out — each journey tracks its sessions, log entries, and optionally a GPS route.</p>
+  <h3>Starting, pausing, and ending</h3>
+  <p>Tap + on the Journeys screen, give it a name (one is suggested automatically), pick a vehicle type, and optionally enter a starting odometer reading — this creates an automatic Waypoint entry marked "Journey start." Choosing "Other" as the vehicle type reveals a free-text field for any vehicle name.</p>
+  <p>While a journey is active, a green badge with its name appears on the Home screen — tap it to jump back in, and use the Add Log Entry button there for quick entries without navigating away.</p>
+  <p>Tap Pause on the journey detail screen to suspend a journey without ending it, useful for overnight stops or lunch breaks — this stops GPS recording and the volume service and adds a "Journey paused" entry. A paused journey shows on the Home screen in grey. Tap Resume Journey to pick back up; GPS tracking restarts automatically if it was enabled, but you'll need to restart the volume service manually if you want it running again.</p>
+  <p>Tap End Journey when you're done. If a GPS track was recorded, you'll be asked whether to save or discard it, and the journey status changes to Completed.</p>
+  <h3>Music Session journeys</h3>
+  <p>If you tap START on the Home screen without an active Journey, WideOpen automatically creates a background "Music Session" journey to capture your GPS track and stats — no need to start one manually. What happens to it when you stop depends on the Music Session Logging setting: Keep session logs saves it automatically, Prompt to keep asks each time, and Discard session logs deletes it without asking. Music Session journeys appear in your Journeys list and can be filtered by Journey Type.</p>
+  <h3>Organizing your journeys</h3>
+  <p>Journey statuses: Active (green, in progress), Paused (orange, suspended), Completed (blue, ended), and Archived (grey, filed away). Tap the star icon on a journey's detail screen to favorite it. Use the ⋮ menu there to Archive a completed journey — archived journeys are hidden from the default list until you check "Include archived" on the Filters screen. Tap the filter icon on the Journeys screen to narrow by favorites, archived status, journey type, submission status, and vehicle type; a badge shows how many filters are active. Long-press a journey card to enter multi-select mode for bulk deletion — deleting a journey permanently removes its sessions, log entries, and GPS track.</p>
+
+  <h2 id="log-entries">Log Entries <span class="pro-badge">PRO</span></h2>
+  <p>Log entries record points of interest during a journey — fuel stops, meals, waypoints, costs, and more.</p>
+  <p>Tap + in the Log Entries section of the journey detail screen, or use the Add Log Entry shortcut on the Home screen while a journey is active. Choose an entry type (Fuel Stop, Rest Stop, Meal, Lodging, Waypoint, or Custom — Custom reveals a label field). Each entry can include an odometer reading and a cost, optionally tagged with a category (Fuel, Food, Lodging, or Misc) that rolls up into the Cost Summary card. Your current location is captured automatically. Notes are collapsed by default — tap the expand chevron on a card to reveal them.</p>
+  <p>Attach photos with the Camera or Pick Photo buttons on any non-system entry. While a journey is active, the persistent notification also includes a Camera action — even from the lock screen — that opens the camera immediately and saves the photo as a new log entry.</p>
+  <p>If you skip the odometer field, WideOpen estimates one from your starting odometer plus GPS distance traveled since journey start; estimated readings are labeled "(estimate)" wherever shown or exported. Long-press an entry card to enter multi-select mode for bulk deletion — system entries (Journey Started/Paused/Resumed/Completed) can't be deleted individually; they're removed only when the whole journey is deleted.</p>
+
+  <h2 id="gps-track">GPS Track Recording <span class="pro-badge">PRO</span></h2>
+  <p>WideOpen can record a continuous GPS route for each journey, independent of the volume service. Turn it on with the "Record GPS Track" toggle on the New Journey screen (on by default) or the Edit Journey screen — this starts a background tracking service as soon as the journey is active, showing a persistent "GPS Tracking Active" notification. Recording pauses automatically when you pause the journey and resumes when you resume it.</p>
+  <p>Once points are recorded, a GPS Track card on the journey detail screen shows point count and elevation gain/loss; tap the map icon to view the route on an interactive map, color-coded by speed band so you can spot your fastest and slowest stretches at a glance. When you end a journey with a recorded track, you're asked whether to save or discard it — discarded tracks are deleted immediately.</p>
+
+  <h2 id="exporting">Exporting Your Journey <span class="pro-badge">PRO</span></h2>
+  <p>Open the ⋮ menu on a journey detail screen to export in several formats, each pulling the latest GPS track data first:</p>
+  <table>
+    <tr><th>Format</th><th>What's in it</th></tr>
+    <tr><td>PDF</td><td>Journey details, cost summary, sessions, log entries, and a GPS track start/end summary — good for printing or sharing a recap.</td></tr>
+    <tr><td>CSV</td><td>Four sections in one file: Journey Summary, Sessions, Log Entries, and the full GPS Track point table — useful for spreadsheets.</td></tr>
+    <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point.</td></tr>
+    <tr><td>GPX</td><td>Standard GPX 1.1 track file with elevation and per-point speed, ready for mapping or navigation apps.</td></tr>
+    <tr><td>IBA Form PDF</td><td>IBA certification rides only. A 3-page document mirroring the Iron Butt Association's own forms — see IBA Certification Rides below.</td></tr>
+  </table>
+
+  <h2 id="profiles">Profiles <span class="pro-badge">PRO</span></h2>
+  <p>Profiles save your current speed and volume settings under a name so you can reload them instantly. Go to the Profiles screen and tap the save icon to create one; tap a saved profile to load it, and settings update immediately even while the service is running. Create separate profiles for highway riding, city riding, or track days — the active profile name shows on the Home screen. Each profile can carry its own set of alerts, which load automatically when the service starts with that profile active.</p>
+
+  <h2 id="iba">IBA Certification Rides <span class="pro-badge">PRO</span></h2>
+  <p>WideOpen can capture everything required to document an Iron Butt Association endurance ride — witness signatures, odometer readings, and a ride log formatted to match the IBA's own paperwork.</p>
+  <p>Turn on "IBA Certification Ride" when creating a journey. This locks the vehicle type to Motorcycle, forces GPS tracking on, and requires a starting odometer reading. You'll pick the ride type from a dropdown of 250+ officially recognized IBA rides, or choose Other and type your own.</p>
+  <p>Certification rides require rider details (name, address, driver's license number and state) and at least one witness (name, address, and a finger-drawn signature) at both the start and end of the ride; a second witness is optional. Once saved, a witness's name and signature can't be changed, preserving the integrity of the record.</p>
+  <p>Fields marked with an asterisk are required to start or end the ride; a few others (like witness address) aren't required to end the ride but are required before you can mark it Submitted — WideOpen flags the journey "Incomplete" until they're filled in. On the journey detail screen, a status chip shows Ready to Submit (green), Incomplete (orange), or Submitted (blue); tap an Incomplete chip to see exactly what's missing.</p>
+  <p>Editing certain fields after they're recorded (like start/end time) permanently flags the journey as modified — this warning can't be cleared and is called out prominently in the app and on any exported PDF, since the IBA requires unedited records.</p>
+  <p>WideOpen calculates an estimated odometer at every stop using your GPS-tracked distance, helpful for spotting discrepancies before you submit. Certification journeys also get an automatic distance alert every 300 miles as a reminder to grab a receipt before the IBA's 350-mile requirement — adjust or remove it like any other alert.</p>
+  <p>Once a ride shows Ready to Submit, mark it Submitted from the journey detail screen — this adds a permanent, timestamped "Submitted" entry and locks the journey against further edits (you can still favorite, archive, export, or delete it). Use Export IBA Form PDF from the ⋮ menu to generate the document formatted for submission.</p>
+
+  <h2 id="destinations">Saved Destinations & Routes <span class="pro-badge">PRO</span></h2>
+  <p>The Destinations tab lets you save frequently visited places and string them into multi-stop routes you can launch in your favorite map app.</p>
+  <p>On the Destinations tab, tap + to add a place with a name, address or GPS coordinates, notes, and a category (Fuel, Food, Lodging, Destination, or Checkpoint), each shown with its own color bar. Switch to the Routes tab and tap + to build an ordered list of saved destinations, using the up/down arrows to reorder stops.</p>
+  <p>Tap a destination or route card's launch action to open it in your map app. If every stop has coordinates, a route opens as a full multi-stop trip; otherwise it falls back to the first stop with a notice. Choose a preferred map app (Google Maps, Waze, or OsmAnd) in Settings, or override it per destination or per route. Tap a card to edit it; long-press to enter multi-select mode for bulk deletion.</p>
+
+  <h2 id="settings">Settings & Data <span class="pro-badge">PRO</span></h2>
+  <p>Reach Settings from the ⋮ menu on the Home screen. Language and speed unit are available on every tier; the rest is Pro-only.</p>
+  <p><strong>Music Session Logging</strong> controls what happens to the background journey WideOpen creates automatically when you run the volume service without an active Journey (see Music Session journeys above) — choose Keep, Prompt to keep, or Discard.</p>
+  <p><strong>Photo Storage</strong> lets you pick a custom folder for photos taken with the camera or chosen from your gallery when attaching them to log entries; leave it unset to use the app's default storage location.</p>
+  <p><strong>Backup & Restore</strong> — under Data, Export Data lets you pick which profiles, destinations, routes, and journeys to include (plus your app settings) and share the resulting backup file. Import Data reads a previously exported backup file back in. This is a full app backup, separate from the per-journey PDF/CSV/JSON/GPX export described above.</p>
+
+  <h2 id="widget">Home Screen Widget</h2>
+  <p>Add the WideOpen widget to your home screen for at-a-glance status and one-tap control without opening the app. It adapts to whatever size you resize it to, from a compact speed-and-toggle view up to a larger layout showing speed, volume, active profile, and quick actions. Tap the toggle to start or stop the volume service without unlocking your phone. When a journey is active, larger widget layouts show a LOG button <span class="pro-badge">PRO</span> that jumps straight to the Add Log Entry screen. Because WideOpen runs persistent notifications while active, the widget's controls work straight from the lock screen without fully unlocking your phone.</p>
+
+  <h2 id="riding-tips">Riding Tips</h2>
+  <p>Tap START before pulling out — GPS needs a moment to get a fix, so speed may read 0 for the first 30–60 seconds. Once started, both the volume service and GPS tracking keep running with the screen off or while using other apps; the persistent notifications confirm they're active.</p>
+
+  <h2 id="pro-access">Pro Access & Feedback</h2>
+  <p>If you already have a Pro code, open Settings (⋮ menu on the Home screen) and tap Redeem Code. Enter it manually, scan a QR code, or pick an image containing one — this works the same on both tiers.</p>
+  <p>Don't have a code yet? Go to About → Send Feedback and choose Request Pro Trial as the category. Enter your email and submit — your device ID is included automatically so a trial code can be generated for this device. Redeem the code you receive the same way as above.</p>
+  <p>Found a bug, have a suggestion, or a question? Go to About → Send Feedback and pick the matching category. Email is required for Bug Report and Request Pro Trial submissions, and optional otherwise.</p>
+
+  <h2 id="faq">FAQ</h2>
+  <h3>Will my media volume go back to normal when I stop WideOpen?</h3>
+  <p>Yes. When you tap STOP, WideOpen restores your volume to whatever it was set to before you started the service.</p>
+  <h3>Why can't I start a new journey?</h3>
+  <p>WideOpen only allows one active (or paused) journey at a time. The + button on the Journeys screen is hidden whenever a journey is active or paused — end or archive your current journey first.</p>
+  <h3>How often does GPS track recording save a point, and what does it use in the background?</h3>
+  <p>A GPS point is saved every 5 seconds while a journey is active. Track recording runs as an Android foreground service, which is why you'll see a persistent "GPS Tracking Active" notification the whole time it's running.</p>
+  <h3>How does WideOpen calculate elevation gain and loss?</h3>
+  <p>From the altitude recorded at each GPS point along your track. Small changes under about 1.6 feet (0.5 meters) between consecutive points are filtered out so GPS noise doesn't inflate the totals.</p>
+
+  <p class="meta">Have a question this page doesn't answer? Use Send Feedback in the app, or see the <a href="/wideopen/privacy-policy/">Privacy Policy</a>.</p>
+</main>
+
+<footer class="site-footer">
+  © 2026 The Red Headed StepChild. Docs for <a href="/wideopen/">WideOpen</a>.
+</footer>
+</body>
+</html>
