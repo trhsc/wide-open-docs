@@ -286,6 +286,45 @@ li {
   font-weight: 600;
 }
 
+.screens {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 1.2em 0 1.6em;
+}
+
+.screens a.screen {
+  display: block;
+  width: 120px;
+  text-decoration: none;
+}
+
+.screens a.screen:hover {
+  text-decoration: none;
+}
+
+.screens a.screen img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.screens a.screen:hover img {
+  border-color: var(--red);
+  transform: translateY(-2px);
+}
+
+.screens a.screen span {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: var(--muted);
+  text-align: center;
+}
+
 table {
   border-collapse: collapse;
   width: 100%;

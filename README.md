@@ -20,14 +20,27 @@ trhsc-docs/
 │   ├── style.css                       (shared stylesheet)
 │   ├── icons/                          (favicons + apple-touch-icons, per brand/app)
 │   └── img/                            (compressed hero images used on landing pages)
+├── originalResources/                  (gitignored — full-res source art, not shipped)
 └── wideopen/
     ├── index.html
     ├── privacy-policy/index.html
     ├── help/index.html
-    └── beta-testing/index.html
+    ├── beta-testing/index.html
+    └── screenshots/                    (app screenshots: NN_name.png + NN_name_thumb.png)
 ```
 
-Derived, web-sized art lives in `assets/icons/` (32/180/192px favicons + `.ico`) and `assets/img/` (compressed hero images, ~200-380px) — generated from full-resolution source art via ImageMagick (`convert -resize ... -strip`) plus a light PNG quantize pass to shrink file size. Keep source art out of the repo once you've generated what you need from it; only the derived, web-sized files need to ship here.
+Derived, web-sized art lives in `assets/icons/` (32/180/192px favicons + `.ico`) and `assets/img/` (compressed hero images, ~200-380px) — generated from full-resolution source art via ImageMagick (`convert -resize ... -strip`) plus a light PNG quantize pass to shrink file size (`PIL`'s `Image.quantize`, ~256 colors down to ~64-128 depending on how busy the image is). Full-resolution source art belongs in `originalResources/` (gitignored — never pushed) rather than loose in `assets/`; regenerate the derived files there whenever the source changes.
+
+App screenshots follow the same two-tier pattern under each app's own `screenshots/` folder: a `NN_name.png` (capped at 720px wide, for the linked/full-size view) and a matching `NN_name_thumb.png` (capped at 320px wide, for inline display) for every screen. In a doc page, wrap the thumb in a link to the full image using the shared `.screens`/`.screen` gallery classes from `assets/style.css`:
+
+```html
+<div class="screens">
+  <a class="screen" href="/wideopen/screenshots/01_main.png" target="_blank" rel="noopener">
+    <img src="/wideopen/screenshots/01_main_thumb.png" alt="...">
+    <span>Caption</span>
+  </a>
+</div>
+```
 
 When adding a new app, copy this pattern: a new top-level folder with its own `index.html`, `privacy-policy/index.html`, and `help/index.html`, linked from the root `index.html`'s app grid. Keep pages as plain, self-contained HTML (no build step) so GitHub Pages can serve them directly.
 
