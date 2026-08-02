@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Help & User Guide — WideOpen</title>
-<meta name="description" content="How to use WideOpen: media volume control, journeys, GPS tracking, IBA certification rides, and more.">
+<meta name="description" content="How to use WideOpen: media volume control, journeys, GPS tracking, endurance certification rides, and more.">
 <link rel="icon" type="image/png" href="/assets/icons/wideopen-32.png">
 <link rel="apple-touch-icon" href="/assets/icons/wideopen-180.png">
 <link rel="shortcut icon" href="/assets/icons/wideopen-favicon.ico">
@@ -37,7 +37,7 @@
       <li><a href="#gps-track">GPS Track Recording</a></li>
       <li><a href="#exporting">Exporting Your Journey</a></li>
       <li><a href="#profiles">Profiles</a></li>
-      <li><a href="#iba">IBA Certification Rides</a></li>
+      <li><a href="#iba">Endurance Certification Rides</a></li>
       <li><a href="#destinations">Saved Destinations &amp; Routes</a></li>
       <li><a href="#settings">Settings &amp; Data</a></li>
       <li><a href="#widget">Home Screen Widget</a></li>
@@ -48,9 +48,9 @@
   </div>
 
   <h2 id="getting-started">Getting Started</h2>
-  <p>WideOpen automatically raises or lowers your media volume as your speed changes, so music, GPS directions, or podcasts stay audible at highway speed without blasting your ears at a stoplight. It's built for motorcycle tourers, especially riders pursuing Iron Butt Association (IBA) endurance certification.</p>
+  <p>WideOpen automatically raises or lowers your media volume as your speed changes, so music, GPS directions, or podcasts stay audible at highway speed without blasting your ears at a stoplight. It's built for motorcycle tourers, especially riders pursuing long-distance endurance certification — such as the Iron Butt Association's rides.</p>
   <p>Set a minimum speed and volume, and a maximum speed and volume. Below your minimum speed, volume holds at your minimum. Above your maximum speed, it holds at your maximum. In between, it scales smoothly. For example: minimum speed at volume 3, maximum speed at volume 13 — at a speed roughly two-thirds of the way to your max, volume lands around 8.</p>
-  <p><strong>Free tier</strong> gets you the core volume control (Start/Stop from the Home screen, the widget, and launcher shortcuts), the persistent status notification, language, and speed unit. <strong>Pro</strong> (one-time unlock) adds Profiles, Journey and session logging, GPS track recording, IBA certification mode, the camera quick-log, Saved Destinations, and Export/Import.</p>
+  <p><strong>Free tier</strong> gets you the core volume control (Start/Stop from the Home screen, the widget, and launcher shortcuts), the persistent status notification, language, and speed unit. <strong>Pro</strong> (one-time unlock) adds Profiles, Journey and session logging, GPS track recording, endurance certification mode, the camera quick-log, Saved Destinations, and Export/Import.</p>
   <div class="screens">
     <a class="screen" href="/wideopen/screenshots/01_main.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/01_main_thumb.png" alt="WideOpen home screen showing current speed, volume, and settings"><span>Home screen</span></a>
     <a class="screen" href="/wideopen/screenshots/04_help.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/04_help_thumb.png" alt="In-app Help screen"><span>In-app Help</span></a>
@@ -129,7 +129,7 @@
     <tr><td>CSV</td><td>Four sections in one file: Journey Summary, Sessions, Log Entries, and the full GPS Track point table — useful for spreadsheets.</td></tr>
     <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point.</td></tr>
     <tr><td>GPX</td><td>Standard GPX 1.1 track file with elevation and per-point speed, ready for mapping or navigation apps.</td></tr>
-    <tr><td>IBA Form PDF</td><td>IBA certification rides only. A 3-page document mirroring the Iron Butt Association's own forms — see IBA Certification Rides below.</td></tr>
+    <tr><td>Certification PDF</td><td>Endurance certification rides only. A 3-page document in the standard eyewitness/ride-log form format used by long-distance riding organizations — see Endurance Certification Rides below.</td></tr>
   </table>
 
   <h2 id="profiles">Profiles <span class="pro-badge">PRO</span></h2>
@@ -138,14 +138,14 @@
     <a class="screen" href="/wideopen/screenshots/19_profiles.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/19_profiles_thumb.png" alt="Profiles screen"><span>Profiles</span></a>
   </div>
 
-  <h2 id="iba">IBA Certification Rides <span class="pro-badge">PRO</span></h2>
-  <p>WideOpen can capture everything required to document an Iron Butt Association endurance ride — witness signatures, odometer readings, and a ride log formatted to match the IBA's own paperwork.</p>
-  <p>Turn on "IBA Certification Ride" when creating a journey. This locks the vehicle type to Motorcycle, forces GPS tracking on, and requires a starting odometer reading. You'll pick the ride type from a dropdown of 250+ officially recognized IBA rides, or choose Other and type your own.</p>
+  <h2 id="iba">Endurance Certification Rides <span class="pro-badge">PRO</span></h2>
+  <p>WideOpen can capture everything typically required to document a long-distance endurance ride — witness signatures, odometer readings, and a ride log in the standard eyewitness/ride-log form format used by organizations like the Iron Butt Association. You tell WideOpen which certifying body and which ride or challenge you're attempting; it doesn't assume one for you.</p>
+  <p>Turn on "Endurance Certification Ride" when creating a journey. This locks the vehicle type to Motorcycle, forces GPS tracking on, and requires a starting odometer reading. You'll enter the Certification Authority (for example, "Iron Butt Association") and the Ride/Challenge Attempting (for example, "SaddleSore 1000") as free text — whatever your certifying body actually calls it.</p>
   <p>Certification rides require rider details (name, address, driver's license number and state) and at least one witness (name, address, and a finger-drawn signature) at both the start and end of the ride; a second witness is optional. Once saved, a witness's name and signature can't be changed, preserving the integrity of the record.</p>
   <p>Fields marked with an asterisk are required to start or end the ride; a few others (like witness address) aren't required to end the ride but are required before you can mark it Submitted — WideOpen flags the journey "Incomplete" until they're filled in. On the journey detail screen, a status chip shows Ready to Submit (green), Incomplete (orange), or Submitted (blue); tap an Incomplete chip to see exactly what's missing.</p>
-  <p>Editing certain fields after they're recorded (like start/end time) permanently flags the journey as modified — this warning can't be cleared and is called out prominently in the app and on any exported PDF, since the IBA requires unedited records.</p>
-  <p>WideOpen calculates an estimated odometer at every stop using your GPS-tracked distance, helpful for spotting discrepancies before you submit. Certification journeys also get an automatic distance alert every 300 miles as a reminder to grab a receipt before the IBA's 350-mile requirement — adjust or remove it like any other alert.</p>
-  <p>Once a ride shows Ready to Submit, mark it Submitted from the journey detail screen — this adds a permanent, timestamped "Submitted" entry and locks the journey against further edits (you can still favorite, archive, export, or delete it). Use Export IBA Form PDF from the ⋮ menu to generate the document formatted for submission.</p>
+  <p>Editing certain fields after they're recorded (like start/end time) permanently flags the journey as modified — this warning can't be cleared and is called out prominently in the app and on any exported PDF, since certifying bodies typically require unedited records.</p>
+  <p>WideOpen calculates an estimated odometer at every stop using your GPS-tracked distance, helpful for spotting discrepancies before you submit. Certification journeys also get an automatic distance alert every 300 miles — tuned as a reminder to grab a receipt ahead of the Iron Butt Association's 350-mile requirement for its SaddleSore-class rides. If your certifying body uses a different threshold, adjust or remove the alert like any other.</p>
+  <p>Once a ride shows Ready to Submit, mark it Submitted from the journey detail screen — this adds a permanent, timestamped "Submitted" entry and locks the journey against further edits (you can still favorite, archive, export, or delete it). Use Export Certification PDF from the ⋮ menu to generate the document, with the certifying body and ride/challenge you entered printed on it, formatted for submission.</p>
 
   <h2 id="destinations">Saved Destinations & Routes <span class="pro-badge">PRO</span></h2>
   <p>The Destinations tab lets you save frequently visited places and string them into multi-stop routes you can launch in your favorite map app.</p>
