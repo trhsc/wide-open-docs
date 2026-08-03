@@ -37,6 +37,7 @@
       <li><a href="#gps-track">GPS Track Recording</a></li>
       <li><a href="#exporting">Exporting Your Journey</a></li>
       <li><a href="#profiles">Profiles</a></li>
+      <li><a href="#vehicles">Vehicles</a></li>
       <li><a href="#iba">Endurance Certification Rides</a></li>
       <li><a href="#destinations">Saved Destinations &amp; Routes</a></li>
       <li><a href="#settings">Settings &amp; Data</a></li>
@@ -120,6 +121,7 @@
     </div>
   </div>
   <p>Tap + in the Log Entries section of the journey detail screen, or use the Add Log Entry shortcut on the Home screen while a journey is active. Choose an entry type (Fuel Stop, Rest Stop, Meal, Lodging, Waypoint, or Custom — Custom reveals a label field). Each entry can include an odometer reading and a cost, optionally tagged with a category (Fuel, Food, Lodging, or Misc) that rolls up into the Cost Summary card. Your current location is captured automatically. Notes are collapsed by default — tap the expand chevron on a card to reveal them.</p>
+  <p>On a Fuel Stop entry, turn on Filled to Full and enter how much fuel you added to log a full tank (in your Fluid Unit — set in Settings, or overridden per vehicle, see <a href="#vehicles">Vehicles</a> below). WideOpen uses full-fill entries to calculate your fuel economy between fill-ups automatically. The result appears as Fuel added and Fuel economy on the journey detail screen and in exports; figures calculated using an estimated odometer are labeled "(est.)".</p>
   <p>Attach photos with the Camera or Pick Photo buttons on any non-system entry. While a journey is active, the persistent notification also includes a Camera action — even from the lock screen — that opens the camera immediately and saves the photo as a new log entry.</p>
   <p>If you skip the odometer field, WideOpen estimates one from your starting odometer plus GPS distance traveled since journey start; estimated readings are labeled "(estimate)" wherever shown or exported. Long-press an entry card to enter multi-select mode for bulk deletion — system entries (Journey Started/Paused/Resumed/Completed) can't be deleted individually; they're removed only when the whole journey is deleted.</p>
 
@@ -137,8 +139,8 @@
   <p>Open the ⋮ menu on a journey detail screen to export in several formats, each pulling the latest GPS track data first:</p>
   <table>
     <tr><th>Format</th><th>What's in it</th></tr>
-    <tr><td>PDF</td><td>Journey details, cost summary, sessions, log entries, and a GPS track start/end summary — good for printing or sharing a recap.</td></tr>
-    <tr><td>CSV</td><td>Four sections in one file: Journey Summary, Sessions, Log Entries, and the full GPS Track point table — useful for spreadsheets.</td></tr>
+    <tr><td>PDF</td><td>Journey details, cost summary, sessions, log entries, a GPS track start/end summary, and a fuel summary when the journey has fuel data — good for printing or sharing a recap.</td></tr>
+    <tr><td>CSV</td><td>Journey Summary, Sessions, Log Entries, and the full GPS Track point table in one file, plus a Fuel section when the journey has fuel data recorded on it — useful for spreadsheets.</td></tr>
     <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point.</td></tr>
     <tr><td>GPX</td><td>Standard GPX 1.1 track file with elevation and per-point speed, ready for mapping or navigation apps.</td></tr>
     <tr><td>Certification PDF</td><td>Endurance certification rides only. A 3-page document in the standard eyewitness/ride-log form format used by long-distance riding organizations — see Endurance Certification Rides below.</td></tr>
@@ -152,6 +154,11 @@
       <a class="screen" href="/wideopen/screenshots/19_profiles.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/19_profiles_thumb.png" alt="Profiles screen"><span>Profiles</span></a>
     </div>
   </div>
+
+  <h2 id="vehicles">Vehicles <span class="pro-badge">PRO</span></h2>
+  <p>The Garage tab lets you save details about each vehicle you ride and link journeys to it — useful for tracking mileage and fuel economy per bike.</p>
+  <p>On the Garage tab, tap + and give it a name. Vehicle type, make, model, year, tank capacity, and VIN are all optional. Current Odometer is required — worth getting right up front, since it's much harder to reconstruct later. Each vehicle can also override the app-wide Speed Unit and Fluid Unit (set in Settings); leave a vehicle's units on Default to just use the app-wide setting.</p>
+  <p>When creating a journey, use the Saved Vehicle field to pick a garage vehicle instead of setting a vehicle type by hand — the vehicle's type is used automatically, and the journey detail screen shows which vehicle it's linked to. Deleting a vehicle from the Garage doesn't delete journeys linked to it; they just show no vehicle afterward. Long-press a vehicle card to enter selection mode for bulk deletion.</p>
 
   <h2 id="iba">Endurance Certification Rides <span class="pro-badge">PRO</span></h2>
   <p>WideOpen can capture everything typically required to document a long-distance endurance ride — witness signatures, odometer readings, and a ride log in the standard eyewitness/ride-log form format used by organizations like the Iron Butt Association. You tell WideOpen which certifying body and which ride or challenge you're attempting; it doesn't assume one for you.</p>
@@ -175,7 +182,7 @@
   </div>
 
   <h2 id="settings">Settings & Data <span class="pro-badge">PRO</span></h2>
-  <p>Reach Settings from the ⋮ menu on the Home screen. Language and speed unit are available on every tier; the rest is Pro-only.</p>
+  <p>Reach Settings from the ⋮ menu on the Home screen. Language, speed unit, and fluid unit are available on every tier; the rest is Pro-only.</p>
   <p><strong>Music Session Logging</strong> controls what happens to the background journey WideOpen creates automatically when you run the volume service without an active Journey (see Music Session journeys above) — choose Keep, Prompt to keep, or Discard.</p>
   <p><strong>Photo Storage</strong> lets you pick a custom folder for photos taken with the camera or chosen from your gallery when attaching them to log entries; leave it unset to use the app's default storage location.</p>
   <p><strong>Backup & Restore</strong> — under Data, Export Data lets you pick which profiles, destinations, routes, and journeys to include (plus your app settings) and share the resulting backup file. Import Data reads a previously exported backup file back in. This is a full app backup, separate from the per-journey PDF/CSV/JSON/GPX export described above.</p>
