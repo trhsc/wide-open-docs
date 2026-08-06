@@ -38,7 +38,7 @@
       <li><a href="#exporting">Exporting Your Journey</a></li>
       <li><a href="#profiles">Profiles</a></li>
       <li><a href="#vehicles">Vehicles</a></li>
-      <li><a href="#iba">Endurance Certification Rides</a></li>
+      <li><a href="#iba">Certification Rides</a></li>
       <li><a href="#destinations">Saved Destinations &amp; Routes</a></li>
       <li><a href="#settings">Settings &amp; Data</a></li>
       <li><a href="#widget">Home Screen Widget</a></li>
@@ -51,7 +51,7 @@
   <h2 id="getting-started">Getting Started</h2>
   <p>WideOpen automatically adjusts your media volume to your speed, keeping your music, turn-by-turn directions, or podcasts at the right level whether you're crawling through traffic or running wide open on the highway. It's built for motorcycle tourers, especially riders pursuing long-distance endurance certification — such as the Iron Butt Association's rides.</p>
   <p>Set a minimum speed and volume, and a maximum speed and volume. Below your minimum speed, volume holds at your minimum. Above your maximum speed, it holds at your maximum. In between, it scales smoothly. For example: minimum speed at volume 3, maximum speed at volume 13 — at a speed roughly two-thirds of the way to your max, volume lands around 8.</p>
-  <p><strong>Free tier</strong> gets you the core volume control (Start/Stop from the Home screen, the widget, and launcher shortcuts), the persistent status notification, language, and speed unit. <strong>Pro</strong> (one-time unlock) adds Profiles, Journey and session logging, GPS track recording, endurance certification mode, the camera quick-log, Saved Destinations, and Export/Import.</p>
+  <p><strong>Free tier</strong> gets you the core volume control (Start/Stop from the Home screen, the widget, and launcher shortcuts), the persistent status notification, language, speed unit, and fluid unit. <strong>Pro</strong> (one-time unlock) adds Profiles, Journey and session logging, Log Entries with fuel economy tracking, GPS track recording, Vehicles/Garage, certification mode, the camera quick-log, Saved Destinations, and Export/Import.</p>
   <div class="screens-box">
     <p class="screens-label">Screenshots</p>
     <div class="screens">
@@ -143,7 +143,7 @@
     <tr><td>CSV</td><td>Journey Summary, Sessions, Log Entries, and the full GPS Track point table in one file, plus a Fuel section when the journey has fuel data recorded on it — useful for spreadsheets.</td></tr>
     <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point.</td></tr>
     <tr><td>GPX</td><td>Standard GPX 1.1 track file with elevation and per-point speed, ready for mapping or navigation apps.</td></tr>
-    <tr><td>Certification PDF</td><td>Endurance certification rides only. A 3-page document in the standard eyewitness/ride-log form format used by long-distance riding organizations — see Endurance Certification Rides below.</td></tr>
+    <tr><td>Certification PDF</td><td>Certification rides only. A 3-page document in the standard eyewitness/ride-log form format used by long-distance riding organizations — see Certification Rides below.</td></tr>
   </table>
 
   <h2 id="profiles">Profiles <span class="pro-badge">PRO</span></h2>
@@ -160,11 +160,12 @@
   <p>On the Garage tab, tap + and give it a name. Vehicle type, make, model, year, tank capacity, and VIN are all optional. Current Odometer is required — worth getting right up front, since it's much harder to reconstruct later. Each vehicle can also override the app-wide Speed Unit and Fluid Unit (set in Settings); leave a vehicle's units on Default to just use the app-wide setting.</p>
   <p>When creating a journey, use the Saved Vehicle field to pick a garage vehicle instead of setting a vehicle type by hand — the vehicle's type is used automatically, and the journey detail screen shows which vehicle it's linked to. Deleting a vehicle from the Garage doesn't delete journeys linked to it; they just show no vehicle afterward. Long-press a vehicle card to enter selection mode for bulk deletion.</p>
 
-  <h2 id="iba">Endurance Certification Rides <span class="pro-badge">PRO</span></h2>
+  <h2 id="iba">Certification Rides <span class="pro-badge">PRO</span></h2>
   <p>WideOpen can capture everything typically required to document a long-distance endurance ride — witness signatures, odometer readings, and a ride log in the standard eyewitness/ride-log form format used by organizations like the Iron Butt Association. You tell WideOpen which certifying body and which ride or challenge you're attempting; it doesn't assume one for you.</p>
-  <p>Turn on "Endurance Certification Ride" when creating a journey. This locks the vehicle type to Motorcycle, forces GPS tracking on, and requires a starting odometer reading. You'll enter the Certification Authority (for example, "Iron Butt Association") and the Ride/Challenge Attempting (for example, "SaddleSore 1000") as free text — whatever your certifying body actually calls it.</p>
+  <p>Turn on "Certification" when creating a journey. This forces GPS tracking on and requires a starting odometer reading. You'll enter the Certification Authority (for example, "Iron Butt Association") and the Ride/Challenge Attempting (for example, "SaddleSore 1000") as free text — whatever your certifying body actually calls it.</p>
   <p>Certification rides require rider details (name, address, driver's license number and state) and at least one witness (name, address, and a finger-drawn signature) at both the start and end of the ride; a second witness is optional. Once saved, a witness's name and signature can't be changed, preserving the integrity of the record.</p>
-  <p>Fields marked with an asterisk are required to start or end the ride; a few others (like witness address) aren't required to end the ride but are required before you can mark it Submitted — WideOpen flags the journey "Incomplete" until they're filled in. On the journey detail screen, a status chip shows Ready to Submit (green), Incomplete (orange), or Submitted (blue); tap an Incomplete chip to see exactly what's missing.</p>
+  <p>Fields marked with an asterisk are required to start or end the ride; a few others (like witness address) aren't required to end the ride but are required before you can mark it Submitted — WideOpen flags the journey "Incomplete" until they're filled in. On the journey detail screen, a status chip shows Incomplete (orange), Ready to Submit (green), Submitted (blue), Accepted (green), or Rejected (red); tap an Incomplete chip to see exactly what's missing.</p>
+  <p>Once a ride is Submitted, two buttons on the journey detail screen let you record whether the certifying body accepted or rejected it. Tapping the same button again clears the decision back to just Submitted.</p>
   <p>Editing certain fields after they're recorded (like start/end time) permanently flags the journey as modified — this warning can't be cleared and is called out prominently in the app and on any exported PDF, since certifying bodies typically require unedited records.</p>
   <p>WideOpen calculates an estimated odometer at every stop using your GPS-tracked distance, helpful for spotting discrepancies before you submit. Certification journeys also get an automatic distance alert every 300 miles — tuned as a reminder to grab a receipt ahead of the Iron Butt Association's 350-mile requirement for its SaddleSore-class rides. If your certifying body uses a different threshold, adjust or remove the alert like any other.</p>
   <p>Once a ride shows Ready to Submit, mark it Submitted from the journey detail screen — this adds a permanent, timestamped "Submitted" entry and locks the journey against further edits (you can still favorite, archive, export, or delete it). Use Export Certification PDF from the ⋮ menu to generate the document, with the certifying body and ride/challenge you entered printed on it, formatted for submission.</p>
