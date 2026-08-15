@@ -127,11 +127,13 @@
 
   <h2 id="gps-track">GPS Track Recording <span class="pro-badge">PRO</span></h2>
   <p>WideOpen can record a continuous GPS route for each journey, independent of the volume service. Turn it on with the "Record GPS Track" toggle on the New Journey screen (on by default) or the Edit Journey screen — this starts a background tracking service as soon as the journey is active, showing a persistent "GPS Tracking Active" notification. Recording pauses automatically when you pause the journey and resumes when you resume it.</p>
-  <p>Once points are recorded, a GPS Track card on the journey detail screen shows point count and elevation gain/loss; tap the map icon to view the route on an interactive map, color-coded by speed band so you can spot your fastest and slowest stretches at a glance. When you end a journey with a recorded track, you're asked whether to save or discard it — discarded tracks are deleted immediately.</p>
+  <p>Once points are recorded, a GPS Track card on the journey detail screen shows point count and elevation gain/loss; tap the map icon to view the route on an interactive map. The route line is color-coded by speed in a gradient from slowest (red) to fastest (purple), so you can spot your fastest and slowest stretches at a glance — the speed range each color covers scales to the journey's vehicle type, so Bicycle and On Foot journeys still show color variation at walking and cycling speeds instead of rendering as a single color. When you end a journey with a recorded track, you're asked whether to save or discard it — discarded tracks are deleted immediately.</p>
+  <p>Tap the layers icon on the route map to show or hide the segment chooser (the "Showing" picker), a speed-color legend, an elevation chart, an acceleration/braking chart, and the replay bar — the charts re-filter automatically if you narrow the view with the segment chooser. For completed journeys with a GPS track, replay plays back the route: the map marker moves along the recorded path (auto-recentering as it goes, until you pan away — tap the recenter button to resume following), with a matching cursor sweeping across whichever charts are open. The playback speed options are scaled to the journey's length, so the fastest one always finishes the whole route in about 2–3 minutes, and you can drag the slider to jump to any point in the journey.</p>
+  <p>WideOpen also samples your phone's motion sensor while recording and shows your hardest acceleration and hardest braking as a stat on the journey and on each session — labeled "(est.)" since these readings depend on how your phone is mounted, so they're an estimate rather than precise telemetry.</p>
   <div class="screens-box">
     <p class="screens-label">Screenshots</p>
     <div class="screens">
-      <a class="screen" href="/wideopen/screenshots/13_route_map.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/13_route_map_thumb.png" alt="Recorded GPS route on an interactive map"><span>Route map</span></a>
+      <a class="screen" href="/wideopen/screenshots/13_route_map.png" target="_blank" rel="noopener"><img src="/wideopen/screenshots/13_route_map_thumb.png" alt="Recorded GPS route on an interactive map, with the layers menu, speed legend, and replay bar open"><span>Route map</span></a>
     </div>
   </div>
 
@@ -139,9 +141,9 @@
   <p>Open the ⋮ menu on a journey detail screen to export in several formats, each pulling the latest GPS track data first:</p>
   <table>
     <tr><th>Format</th><th>What's in it</th></tr>
-    <tr><td>PDF</td><td>Journey details, cost summary, sessions, log entries, a GPS track start/end summary, and a fuel summary when the journey has fuel data — good for printing or sharing a recap.</td></tr>
-    <tr><td>CSV</td><td>Journey Summary, Sessions, Log Entries, and the full GPS Track point table in one file, plus a Fuel section when the journey has fuel data recorded on it — useful for spreadsheets.</td></tr>
-    <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point.</td></tr>
+    <tr><td>PDF</td><td>Journey details, cost summary, sessions, log entries, a GPS track start/end summary (including hardest acceleration/braking, when recorded), and a fuel summary when the journey has fuel data — good for printing or sharing a recap.</td></tr>
+    <tr><td>CSV</td><td>Journey Summary, Sessions, Log Entries, and the full GPS Track point table (each point's speed plus its acceleration/braking reading) in one file, plus a Fuel section when the journey has fuel data recorded on it — useful for spreadsheets.</td></tr>
+    <tr><td>JSON</td><td>A complete backup of the journey: every field, session, log entry, and GPS point (including per-point acceleration/braking and a journey-level hardest-acceleration/braking summary).</td></tr>
     <tr><td>GPX</td><td>Standard GPX 1.1 track file with elevation and per-point speed, ready for mapping or navigation apps.</td></tr>
     <tr><td>Certification PDF</td><td>Certification rides only. A 3-page document in the standard eyewitness/ride-log form format used by long-distance riding organizations — see Certification Rides below.</td></tr>
   </table>
